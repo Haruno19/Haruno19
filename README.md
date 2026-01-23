@@ -11,7 +11,7 @@
     <br>
         &emsp; <b>‣</b> I dream of living in Japan
     <br>
-        &emsp; <b>‣</b> I like animation, minimalism and math
+        &emsp; <b>‣</b> I like animation, warm colors and math
     <br>
     <br>
     <i><a href="https://shinseiki.blog">check out my blog about animation</a></i>
