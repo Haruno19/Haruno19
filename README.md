@@ -1,18 +1,20 @@
-<img src="https://github.com/user-attachments/assets/9053b3d5-8b6f-44cf-9a0c-8c4975bf29d5" height="100px">
+<img src="images/header.jpg" height="100px">
 
+<br />
 <samp> ⛩ よろしく Welcome
 <p>
     <samp>
-        &emsp; <b>‣</b> Graduate at Bicocca University [Milan] <samp><i>- Computer Science </i></samp>
-    <br>
-        &emsp; <b>‣</b> Software Developer and AI R&D at <a href="http://www.redixlabs.com/">ReDiX</a>
-    <br>
+        &emsp; <b>‣</b> Computer Science Graduate at Bicocca University <samp>[Milan]</samp>
+        <br />
+        &emsp; <b>‣</b> Software Developer and AI R&D at <a style="color: #F0C75E; text-decoration: none;" href="https://www.redixlabs.ai/">ReDiX</a>
+        <br/ >
         &emsp; <b>‣</b> I dream of living in Japan
-    <br>
+        <br/ >
         &emsp; <b>‣</b> I like animation, warm colors and math
-    <br>
-    <br>
-    <i><a href="https://shinseiki.blog">check out my blog about animation</a></i>
+        <br />
+        <br />
     </samp>
+    <i><a style="color: #F0C75E; text-decoration: none;" href="https://shinseiki.blog">check out my blog about animation ~</a></i>
 </p>
 
+<img src="images/meadow.gif" witdh="100%">
