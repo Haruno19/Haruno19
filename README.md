@@ -6,7 +6,7 @@
     <samp>
         &emsp; <b>‣</b> Computer Science Graduate at Bicocca University <samp>[Milan]</samp>
         <br />
-        &emsp; <b>‣</b> Software Developer and AI R&D at <a style="color: #F0C75E; text-decoration: none;" href="https://www.redixlabs.ai/">ReDiX</a>
+        &emsp; <b>‣</b> Software Developer and AI R&D at <a href="https://www.redixlabs.ai/"><img src="images/redix.svg" alt="ReDiX"></a>
         <br/ >
         &emsp; <b>‣</b> I dream of living in Japan
         <br/ >
@@ -14,7 +14,7 @@
         <br />
         <br />
     </samp>
-    <i><a style="color: #F0C75E; text-decoration: none;" href="https://shinseiki.blog">check out my blog about animation ~</a></i>
+        <i><a href="https://shinseiki.blog"><img src="images/blog.svg" alt="check out my blog about animation ~"></a></i>
+    <br />
+    <img src="images/meadow.gif" width="100%">
 </p>
-
-<img src="images/meadow.gif" witdh="100%">
